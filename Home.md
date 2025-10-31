@@ -1,6 +1,5 @@
 Welcome to the SBL--Case-Study-on-Managing-Emotional-Outbursts-in-a-High-Pressure-Academic-Environment wiki!
 
-[text](url)Case Study on Managing Emotional Outbursts in a High-Pressure Academic Environment
 
 College life is often described as the best time of our lives — full of learning, friendships, and growth. But honestly, sometimes it feels like a never-ending race. Between deadlines, exams, and expectations, it can get extremely overwhelming. I realized this the hard way when I personally went through a phase where stress completely got the better of me. This is my real experience of how I dealt with an emotional outburst in a high-pressure academic situation, what I learned from it, and how I managed to get back on track.
 
